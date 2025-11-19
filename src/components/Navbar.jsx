@@ -547,30 +547,224 @@ const Navbar = () => {
         )}
       </nav>
 
-      {/* Login Modal - Same as before but with responsive improvements */}
-      {showLoginModal && (
-        <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
-          <div className="bg-gradient-to-br from-slate-50 to-blue-50 rounded-2xl p-4 md:p-6 max-w-md w-full max-h-[90vh] overflow-y-auto border border-slate-200">
-            {/* Modal content remains the same but with responsive text sizes */}
-            <div className="text-center mb-4">
-              <div className="w-12 h-12 md:w-14 md:h-14 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-3">
-                <svg className="w-5 h-5 md:w-6 md:h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  {/* Icons remain the same */}
-                </svg>
-              </div>
-              <h2 className="text-lg md:text-xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                {showForgotPassword ? "Reset Password" : isRegisterMode ? "Create Account" : "Welcome Back"}
-              </h2>
-              <p className="text-slate-600 mt-1 text-xs md:text-sm">
-                {showForgotPassword ? "Enter your email to reset your password" : isRegisterMode ? "Create your account to start ordering" : "Sign in to your account to continue"}
-              </p>
-            </div>
-
-            {/* Form content remains the same but with responsive padding */}
-            {/* ... */}
-          </div>
+      {/* Login Modal with Responsive Improvements */}
+{showLoginModal && (
+  <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-3 sm:p-4">
+    <div className="bg-gradient-to-br from-slate-50 to-blue-50 rounded-2xl p-4 sm:p-6 max-w-md w-full max-h-[90vh] overflow-y-auto border border-slate-200">
+      {/* Modal Header */}
+      <div className="text-center mb-4 sm:mb-6">
+        <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-3">
+          <svg
+            className="w-5 h-5 sm:w-6 sm:h-6 text-white"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            {showForgotPassword ? (
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"
+              />
+            ) : isRegisterMode ? (
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"
+              />
+            ) : (
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"
+              />
+            )}
+          </svg>
         </div>
+        <h2 className="text-lg sm:text-xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+          {showForgotPassword
+            ? "Reset Password"
+            : isRegisterMode
+            ? "Create Account"
+            : "Welcome Back"}
+        </h2>
+        <p className="text-slate-600 mt-1 text-xs sm:text-sm">
+          {showForgotPassword
+            ? "Enter your email to reset your password"
+            : isRegisterMode
+            ? "Create your account to start ordering"
+            : "Sign in to your account to continue"}
+        </p>
+      </div>
+
+      {/* Forgot Password Form */}
+      {showForgotPassword ? (
+        <form onSubmit={handleForgotPassword} className="space-y-4 sm:space-y-6">
+          <div>
+            <label className="block text-sm font-medium text-slate-700 mb-2">
+              Email Address
+            </label>
+            <input
+              type="email"
+              name="email"
+              required
+              className="w-full px-3 py-2 sm:py-3 text-sm sm:text-base border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all duration-200 bg-white"
+              placeholder="Enter your email address"
+            />
+          </div>
+
+          <div className="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-3 pt-2">
+            <button
+              type="button"
+              onClick={() => setShowForgotPassword(false)}
+              className="flex-1 bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold py-2 sm:py-3 px-3 rounded-lg transition-all duration-300 hover:scale-105 text-sm sm:text-base"
+            >
+              Back
+            </button>
+            <button
+              type="submit"
+              className="flex-1 bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white font-bold py-2 sm:py-3 px-3 rounded-lg transition-all duration-300 hover:scale-105 text-sm sm:text-base"
+            >
+              Send Reset Link
+            </button>
+          </div>
+        </form>
+      ) : (
+        /* Login/Register Form */
+        <form
+          onSubmit={isRegisterMode ? handleRegister : handleLogin}
+          className="space-y-3 sm:space-y-4"
+        >
+          {/* Name Field */}
+          <div>
+            <label className="block text-sm font-medium text-slate-700 mb-1 sm:mb-2">
+              Full Name
+            </label>
+            <input
+              type="text"
+              name="name"
+              required
+              className="w-full px-3 py-2 sm:py-3 text-sm sm:text-base border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all duration-200 bg-white"
+              placeholder="Enter your full name"
+            />
+          </div>
+
+          {/* Email Field */}
+          <div>
+            <label className="block text-sm font-medium text-slate-700 mb-1 sm:mb-2">
+              Email
+            </label>
+            <input
+              type="email"
+              name="email"
+              required
+              className="w-full px-3 py-2 sm:py-3 text-sm sm:text-base border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all duration-200 bg-white"
+              placeholder="Enter your email"
+            />
+          </div>
+
+          {/* Phone Field for Register */}
+          {isRegisterMode && (
+            <div>
+              <label className="block text-sm font-medium text-slate-700 mb-1 sm:mb-2">
+                Phone Number
+              </label>
+              <input
+                type="tel"
+                name="phone"
+                className="w-full px-3 py-2 sm:py-3 text-sm sm:text-base border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all duration-200 bg-white"
+                placeholder="Enter your phone number"
+              />
+            </div>
+          )}
+
+          {/* Password Field */}
+          <div>
+            <label className="block text-sm font-medium text-slate-700 mb-1 sm:mb-2">
+              Password
+            </label>
+            <input
+              type="password"
+              name="password"
+              required
+              className="w-full px-3 py-2 sm:py-3 text-sm sm:text-base border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all duration-200 bg-white"
+              placeholder="Enter your password"
+            />
+          </div>
+
+          {/* Confirm Password Field (Register only) */}
+          {isRegisterMode && (
+            <div>
+              <label className="block text-sm font-medium text-slate-700 mb-1 sm:mb-2">
+                Confirm Password
+              </label>
+              <input
+                type="password"
+                name="confirmPassword"
+                required
+                className="w-full px-3 py-2 sm:py-3 text-sm sm:text-base border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all duration-200 bg-white"
+                placeholder="Confirm your password"
+              />
+            </div>
+          )}
+
+          {/* Form Links */}
+          <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center space-y-2 sm:space-y-0 pt-1 sm:pt-2">
+            {!isRegisterMode && (
+              <button
+                type="button"
+                onClick={() => setShowForgotPassword(true)}
+                className="text-blue-600 hover:text-blue-700 text-xs sm:text-sm transition-colors font-medium text-left sm:text-center"
+              >
+                Forgot password?
+              </button>
+            )}
+
+            <button
+              type="button"
+              onClick={() => setIsRegisterMode(!isRegisterMode)}
+              className="text-purple-600 hover:text-purple-700 text-xs sm:text-sm font-medium transition-colors text-left sm:text-center"
+            >
+              {isRegisterMode
+                ? "Already have an account? Sign in"
+                : "Don't have an account? Register"}
+            </button>
+          </div>
+
+          {/* Action Buttons */}
+          <div className="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-3 pt-2 sm:pt-4">
+            <button
+              type="button"
+              onClick={closeModal}
+              className="flex-1 bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold py-2 sm:py-3 px-3 rounded-lg transition-all duration-300 hover:scale-105 text-sm sm:text-base"
+            >
+              Cancel
+            </button>
+            <button
+              type="submit"
+              className="flex-1 bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white font-bold py-2 sm:py-3 px-3 rounded-lg transition-all duration-300 hover:scale-105 text-sm sm:text-base"
+            >
+              {isRegisterMode ? "Register" : "Sign in"}
+            </button>
+          </div>
+        </form>
       )}
+
+      {/* Close Button for Mobile */}
+      <button
+        onClick={closeModal}
+        className="absolute top-3 right-3 sm:top-4 sm:right-4 text-slate-400 hover:text-slate-600 transition-colors md:hidden"
+      >
+        <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+  </div>
+)}
     </>
   );
 };
