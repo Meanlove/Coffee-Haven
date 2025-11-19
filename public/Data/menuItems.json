@@ -1,0 +1,247 @@
+{
+  "menuItems": [
+    {
+      "id": 1,
+      "name": "Caramel Black Coffee",
+      "category": "coffee",
+      "price": 4.5,
+      "image": "https://i.pinimg.com/736x/cc/45/62/cc456290f0e29927de9a91d4524bf516.jpg",
+      "description": "Black coffee with delicious caramel flavor",
+      "popular": true
+    },
+    {
+      "id": 2,
+      "name": "Sesame Coffee",
+      "category": "coffee",
+      "price": 4.25,
+      "image": "https://i.pinimg.com/736x/9f/d5/c9/9fd5c93f55db19e4969ffc8a7f180f87.jpg",
+      "description": "Natural sesame coffee from Laos",
+      "popular": false
+    },
+    {
+      "id": 3,
+      "name": "Caramel Macchiato",
+      "category": "coffee",
+      "price": 5,
+      "image": "https://i.pinimg.com/736x/89/6d/1f/896d1fe0d8abed7069424b195ed5f4a9.jpg",
+      "description": "Special coffee with caramel and milk",
+      "popular": true
+    },
+    {
+      "id": 4,
+      "name": "Americano",
+      "category": "coffee",
+      "price": 3.75,
+      "image": "https://i.pinimg.com/1200x/4c/3b/b1/4c3bb112c6d09dfa4f6c5db2104c25e1.jpg",
+      "description": "Classic American black coffee",
+      "popular": false
+    },
+    {
+      "id": 5,
+      "name": "Iced Coffee",
+      "category": "coffee",
+      "price": 4,
+      "image": "https://i.pinimg.com/1200x/d9/0b/92/d90b92eb9e99b69f2e30be3b080fe5a2.jpg",
+      "description": "Refreshing iced coffee with milk",
+      "popular": true
+    },
+    {
+      "id": 6,
+      "name": "Orange Juice",
+      "category": "juice",
+      "price": 4,
+      "image": "https://i.pinimg.com/1200x/f1/4e/70/f14e7007806beed9f34ff9cf733e5e52.jpg",
+      "description": "Fresh orange juice with natural vitamins",
+      "popular": true
+    },
+    {
+      "id": 7,
+      "name": "Watermelon Juice",
+      "category": "juice",
+      "price": 3.5,
+      "image": "https://i.pinimg.com/1200x/56/27/50/562750b2c8e0b7e680d90a97f0e56b4b.jpg",
+      "description": "Sweet and refreshing watermelon juice",
+      "popular": false
+    },
+    {
+      "id": 8,
+      "name": "Mixed Fruit Juice",
+      "category": "juice",
+      "price": 4.5,
+      "image": "https://i.pinimg.com/736x/9d/1e/40/9d1e40851b721ad6718997102ec752ea.jpg",
+      "description": "Mixed fruit juice with various fruits",
+      "popular": true
+    },
+    {
+      "id": 9,
+      "name": "Chocolate Cake",
+      "category": "dessert",
+      "price": 6.5,
+      "image": "https://i.pinimg.com/736x/20/6d/c3/206dc392fafca05ab8111473b6ac598b.jpg",
+      "description": "Rich chocolate cake with cream",
+      "popular": true
+    },
+    {
+      "id": 10,
+      "name": "Strawberry Cheesecake",
+      "category": "dessert",
+      "price": 7,
+      "image": "https://i.pinimg.com/736x/41/d7/5a/41d75a7415366af077459fe6add16bdf.jpg",
+      "description": "Creamy cheesecake with fresh strawberries",
+      "popular": true
+    },
+    {
+      "id": 11,
+      "name": "Tiramisu",
+      "category": "dessert",
+      "price": 6.75,
+      "image": "https://i.pinimg.com/736x/fa/76/f1/fa76f1ec051c9af6f4eec65bd819dea2.jpg",
+      "description": "Classic Italian tiramisu dessert",
+      "popular": false
+    },
+    {
+      "id": 12,
+      "name": "Macarons",
+      "category": "dessert",
+      "price": 8,
+      "image": "https://i.pinimg.com/736x/01/e5/90/01e59037eb25bef694fabc2b70ac7967.jpg",
+      "description": "French macarons with various flavors",
+      "popular": true
+    },
+    {
+      "id": 13,
+      "name": "Green Tea",
+      "category": "tea",
+      "price": 3.5,
+      "image": "https://i.pinimg.com/736x/13/55/97/135597e6f137f95e4bca05c2588defa8.jpg",
+      "description": "Traditional green tea with antioxidants",
+      "popular": false
+    },
+    {
+      "id": 14,
+      "name": "Matcha Latte",
+      "category": "tea",
+      "price": 4.75,
+      "image": "https://i.pinimg.com/736x/29/b0/ed/29b0ed68ee088d065deb08d162bac042.jpg",
+      "description": "Japanese matcha green tea with milk",
+      "popular": true
+    },
+    {
+      "id": 15,
+      "name": "Thai Milk Tea",
+      "category": "tea",
+      "price": 4.25,
+      "image": "https://i.pinimg.com/1200x/60/b4/14/60b414b2aa2c82186542d4dfa89d04f3.jpg",
+      "description": "Sweet Thai tea with condensed milk",
+      "popular": true
+    },
+    {
+      "id": 16,
+      "name": "Rainbow Drink",
+      "category": "special",
+      "price": 5.5,
+      "image": "https://i.pinimg.com/1200x/01/8f/97/018f972d7455a30e62656737870b3227.jpg",
+      "description": "Colorful rainbow special drink",
+      "popular": true
+    },
+    {
+      "id": 17,
+      "name": "Berry Special",
+      "category": "special",
+      "price": 5.25,
+      "image": "https://i.pinimg.com/736x/a5/18/66/a518660f23bc441e6780a072ec4c233f.jpg",
+      "description": "Mixed berry special drink",
+      "popular": false
+    },
+    {
+      "id": 18,
+      "name": "Strawberry Smoothie",
+      "category": "smoothie",
+      "price": 5,
+      "image": "https://i.pinimg.com/736x/a8/f1/72/a8f172715061d4a4e4654c19e67d46e8.jpg",
+      "description": "Fresh strawberry smoothie with yogurt",
+      "popular": true
+    },
+    {
+      "id": 19,
+      "name": "Mango Smoothie",
+      "category": "smoothie",
+      "price": 4.75,
+      "image": "https://i.pinimg.com/736x/70/03/85/700385d8f2043dcde4b6327561a5a072.jpg",
+      "description": "Tropical mango smoothie",
+      "popular": true
+    },
+    {
+      "id": 20,
+      "name": "Mixed Berry Smoothie",
+      "category": "smoothie",
+      "price": 5.5,
+      "image": "https://i.pinimg.com/736x/15/0a/5e/150a5e8beae0bdbc3a0e2d8c95c65a2b.jpg",
+      "description": "Antioxidant-rich mixed berry smoothie",
+      "popular": false
+    },
+    {
+      "id": 21,
+      "name": "Green Detox Smoothie",
+      "category": "smoothie",
+      "price": 5.25,
+      "image": "https://i.pinimg.com/1200x/1e/92/70/1e92708d4c30a0c225cd6e2a8d6aac8b.jpg",
+      "description": "Healthy green detox smoothie",
+      "popular": true
+    },
+    {
+      "id": 22,
+      "name": "Chocolate Banana Smoothie",
+      "category": "smoothie",
+      "price": 4.5,
+      "image": "https://i.pinimg.com/736x/ea/19/05/ea190524e264733c2269fc9abaa6c203.jpg",
+      "description": "Creamy chocolate banana smoothie",
+      "popular": false
+    },
+    {
+      "id": 23,
+      "name": "Tropical Smoothie",
+      "category": "smoothie",
+      "price": 5.75,
+      "image": "https://i.pinimg.com/1200x/07/78/4e/07784e2229947c5c8238380b739cb490.jpg",
+      "description": "Tropical fruit mix smoothie",
+      "popular": true
+    },
+    {
+      "id": 24,
+      "name": "Coffee Smoothie",
+      "category": "smoothie",
+      "price": 5,
+      "image": "https://i.pinimg.com/1200x/b3/6d/27/b36d2753ec2757a8f96601466f9ccab5.jpg",
+      "description": "Coffee blended with ice cream",
+      "popular": true
+    },
+    {
+      "id": 25,
+      "name": "Avocado Smoothie",
+      "category": "smoothie",
+      "price": 4.25,
+      "image": "https://i.pinimg.com/736x/6e/07/e6/6e07e60868603cfce5327f96449a0566.jpg",
+      "description": "Creamy avocado smoothie",
+      "popular": false
+    },
+    {
+      "id": 26,
+      "name": "Peach Smoothie",
+      "category": "smoothie",
+      "price": 4.75,
+      "image": "https://i.pinimg.com/736x/2b/bc/18/2bbc1894ce175ade3602341b905d21c5.jpg",
+      "description": "Sweet peach smoothie",
+      "popular": true
+    },
+    {
+      "id": 27,
+      "name": "Pina Colada Smoothie",
+      "category": "smoothie",
+      "price": 5.25,
+      "image": "https://i.pinimg.com/1200x/6c/23/d2/6c23d296266158322b970233ac274643.jpg",
+      "description": "Tropical pina colada flavor smoothie",
+      "popular": true
+    }
+  ]
+}
